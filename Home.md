@@ -1,1 +1,1 @@
-# Tested by @sameerphad72 🥇 
+Welcome to ccpwgl wiki!
